@@ -95,7 +95,7 @@ You should be getting the commands added:
 4. Find the Sub-Action "Run a Program". Double-click it to edit.
 <img width="1660" height="718" alt="image" src="https://github.com/user-attachments/assets/f8c18f9a-3c65-44d1-962a-5bd853809383" />
 
-5. We now need to point it towards the directory where you unzipped the script. Adjust both the `Target` and `Working Directory` accordingly.  
+5. We now need to point it towards the directory where you unzipped the script and `streamerbotsfx.exe`. Adjust both the `Target` and `Working Directory` accordingly.  
 <img width="600" height="571" alt="image" src="https://github.com/user-attachments/assets/fd5e2d29-9fc7-4061-9205-0eadeac03203" />
 
 IF you installed the optional Kick.bot plugin also import `streamerbot_imports/streamerbot_KICKs` the same way. Discard whatever sub actions you're not going to use after the import.
