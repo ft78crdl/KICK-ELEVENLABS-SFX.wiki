@@ -61,7 +61,7 @@ _*the group and SFX name can be changed in the config.json but there is probably
 
 
 ## Step 4: Streamer.bot setup
-Streamer.bot is a cool little software that allows you tons of control over stream interactions. I'd recommend it regardless, though you gotta be less lazy than when using something like Streamlabs.  
+Streamer.bot is a cool little software that allows you tons of control over stream interactions. I'd recommend it even outside of this use case, though you gotta be less lazy than when using something like Streamlabs.  
 
 ### Basic setup   
 1. Download [Streamer.bot](https://streamer.bot/api/releases/streamer.bot/1.0.1/download) (Version 1.X.X).
