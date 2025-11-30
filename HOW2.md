@@ -11,11 +11,13 @@ Be Aware that unless you go to the "creator" tier you are stuck with the fixed a
 
 The credit System is Setup for how a certain person thought he'd do it --> donate KICKs = you get SFX credit. With this in mind certain steps of the setup can be simplified or be tweaked eg. just limit the commands to Subs, add a cooldown to the command instead or also Award credits for Subs.
 
+
 ## Step 1: Download the AI SFX logic and optional files
 1. Download https://github.com/ft78crdl/KICK-ELEVENLABS-SFX/archive/refs/heads/main.zip  
 2. Unzip wherever you want to keep it (eg. C:\Apps\StreamerBotSFX).  
 
 Note: This folder contains a file `config.json` which we will be updating in a few of the following steps. Open it in the Text editor to do so.
+
 
 ## Step 2: ElevenLabs API Setup
 1. Sign up at [ElevenLabs.io](https://elevenlabs.io/).
@@ -26,6 +28,7 @@ Note: This folder contains a file `config.json` which we will be updating in a f
 
 5. Copy the presented Key you get after creating and paste it inside the quotes for `elevenlabs_api_key` in the `config.json`.
 
+
 ## Step 3: OBS Setup
 ### Enable WebSocket
 First we need to make sure that the script can Control your OBS Scenes. For that we need to enable the websocket.
@@ -35,8 +38,10 @@ First we need to make sure that the script can Control your OBS Scenes. For that
 3. Copy the Server Password and paste this password into your `config.json` file under `obs_password`.  
 4. _If your Server port is something other than 4455 then also Change the number listed in the config for `obs_port`_
 
-### Create the Sources
-1. Create a Group in your scene named `SFX`.
+### Create the Sources in the OBS scene
+Next we will be creating the overlay in OBS which will play the SFX.
+
+1. Create a Group in your scene named `SFX`*.
 2. Inside that group, add:
    1. Text Source (GDI+): Name it `SFX Prompt Text` _(add whatever placeholder text you want)_.
    2. Text Source (GDI+): Name it `SFX Prompt Sender` _(add whatever placeholder text you want)_.
@@ -52,3 +57,17 @@ First we need to make sure that the script can Control your OBS Scenes. For that
 <img width="1100" height="340" alt="image" src="https://github.com/user-attachments/assets/4b70ccd8-cb3a-4562-a14d-290aa0d51e3e" />
 
 _I'm assuming you did a similar setup already for Kickbot TTS and have set the monitor device in the OBS settings. Otherwise do that now._  
+
+_*the group and SFX name can be changed in the config.json but there is probably no reason to name them differently._
+
+
+## Step 4: Streamer.bot setup
+
+
+
+
+## Optional: Setup local SFX files
+You can spice things up (or save money) by using local SFX files. This is entirely optional and only partially makes sense to handle with the script but it's there as a functionality.  
+Place whatever .mp3 you want to use in the `/sfx_library` sub directory where you extracted the script and then add them in the `library_map` section of the `config.json`. Enter the prompt you want it to trigger and the filename.  
+Example: "airhorn": "my_airhorn_sound.mp3". Now, if you type "!sfx airhorn", it will play that file instead of generating the effect.  
+(The OBS playback length will be set dynamically to match your mp3 and bypasses the generated length set otherwise.)
