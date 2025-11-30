@@ -35,9 +35,9 @@ First we need to make sure that the script can Control your OBS Scenes. For that
 ### Create the Sources
 1. Create a Group in your scene named `SFX`.
 2. Inside that group, add:
-  1. Text Source (GDI+): Name it `SFX Prompt Text` (Leave text empty).
-  2. Text Source (GDI+): Name it `SFX Prompt Sender` (Leave text empty).
-  3. Media Source: Name it `SFX Audio 1`. Tick "Restart playback when sources becomes active".
+   1. Text Source (GDI+): Name it `SFX Prompt Text` (Leave text empty).
+   2. Text Source (GDI+): Name it `SFX Prompt Sender` (Leave text empty).
+   3. Media Source: Name it `SFX Audio 1`. Tick "Restart playback when sources becomes active".
 3. Go to Advanced Audio Properties (cog icon in mixer) → Set SFX Audio 1 to "Monitor and Output" (so you can hear it too).
 4. Adjust things to however you want them to look. You can also add images to the group, etc.
 5. Once done set the state of the group to hidden (click the "eye" icon). 
