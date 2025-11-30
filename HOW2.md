@@ -33,7 +33,7 @@ First we need to make sure that the script can Control your OBS Scenes. For that
 3. Copy the Server Password and paste this password into your `config.json` file under `obs_password`.
 
 ### Create the Sources
-1. Create a Group in your scene named SFX.
+1. Create a Group in your scene named `SFX`.
 2. Inside that group, add:
    1. Text Source (GDI+): Name it `SFX Prompt Text` (Leave text empty).
    2. Text Source (GDI+): Name it `SFX Prompt Sender` (Leave text empty).
