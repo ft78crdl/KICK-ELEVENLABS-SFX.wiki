@@ -1,8 +1,8 @@
 # AI SFX Command for Kick.com (OBS + Streamer.bot)
 
-**NOTE:**
-This is vibe coded slop I did to see how hard it could be to implement. Sharing this in hopes to see some creative use in future streams from People.  
-I more or less verified if things would work if you followed these steps but I'm also aware I'm typing this for like 2 people. HMU if you struggle.
+> [!NOTE]
+> This is vibe coded slop I did to see how hard it could be to implement. Sharing this in hopes to see some creative use in future streams from People.  
+> I more or less verified if things would work if you followed these steps but I'm also aware I'm typing this for like 2 people. HMU if you struggle.
 
 You will need an API key from ElevenLabs. There is a free Option but you will likely exhaust this very quickly (especially if you want generations longer than 5-10 seconds).  
 --> Unless you are expecting People to use this regularly it might not be worth your Troubles.  
