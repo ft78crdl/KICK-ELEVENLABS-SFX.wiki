@@ -5,9 +5,8 @@
 > I more or less verified if things would work if you followed these steps but I'm also aware I'm typing this for like 2 people. HMU if you struggle.
 
 You will need an API key from ElevenLabs. There is a free Option but you will likely exhaust this very quickly (especially if you want generations longer than 5-10 seconds).  
---> Unless you are expecting People to use this regularly it might not be worth your Troubles.  
-The pricing can be seen at https://elevenlabs.io/pricing?price.section=sound_effects&price.api=true#pricing-table.   
-Be Aware that unless you go to the "creator" tier you are stuck with the fixed amount of gens/month with that Account (you COULD create additional ones but I don't know how they go about those).
+--> Unless you are expecting People to use this regularly it might not be worth your Troubles.   
+Be Aware that unless you go to the ['creator tier'](https://elevenlabs.io/pricing?price.section=sound_effects&price.api=true#pricing-table) you are stuck with the fixed amount of gens/month with that Account (you COULD create additional ones but I don't know how they go about those).
 
 The credit System is Setup for how a certain person thought he'd do it --> donate KICKs = you get SFX credit. With this in mind certain steps of the setup can be simplified or be tweaked eg. just limit the commands to Subs, add a cooldown to the command instead or also Award credits for Subs.
 
