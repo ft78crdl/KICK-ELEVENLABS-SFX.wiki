@@ -61,8 +61,44 @@ _*the group and SFX name can be changed in the config.json but there is probably
 
 
 ## Step 4: Streamer.bot setup
+Streamer.bot is a cool little software that allows you tons of control over stream interactions. I'd recommend it regardless, though you gotta be less lazy than when using something like Streamlabs.  
 
+### Basic setup   
+1. Download [Streamer.bot](https://streamer.bot/api/releases/streamer.bot/1.0.1/download) (Version 1.X.X).
+2. Setup the Streamer.bot login integration (required to use the KICK functions), etc. --> In general just follow their [Wiki](https://docs.streamer.bot/get-started/installation)[2](https://docs.streamer.bot/get-started/setup).
+3. You have the choice of using a bot account to send the messages as, which just means setting up another KICK account with whatever name you desire. (Recommended)
 
+### Optional: KICK plugin for additional functions
+The native integration is still in active development. KICKs are not yet tracked. If you want to use those, or other things like channel point redeems we need the community kick.bot.  
+(Close Streamer.bot when installing it.)
+
+1. Download [Kick.bot plugin](https://github.com/Sehelitar/Kick.bot/releases/download/v1.1.0/Kick.bot-v1.1.0.1_SB-v1.0.zip) (for "SB-v1.0").
+2. Follow the instructions as seen [here](https://github.com/Sehelitar/Kick.bot/wiki/Installation).
+3. ^Since the screenshots are a bit outdated; make sure to extract the files into a subfolder `dlls` (create if required).
+4. Start Streamer.bot and click "Import" at the top and locate the `actions.txt` which is within the `dlls` subdirectory.
+5. In "Action & queues" right click the KickBot thing as outlined in the manual and activate the dll.
+6. It should ask you to sign in as well, do that. If not prompted reopen Streamer.bot again.
+
+### Import commands & logic
+This should hopefully run smooth if you got the prerequisites done...
+
+1. In Streamer.bot, click Import (top bar).
+2. Open the `streamerbot_imports/streamerbot_commands` file included with the initial script download and import the things.
+
+You should be getting the commands added:
+* `!points` - will tell the users how many credits they have
+* `!sfx` - the logic to fire the SFX script (if the user has >=100 credits)
+* `!sfxon` - to enable SFX
+* `!sfxoff` - to disable SFX
+
+3. Now we need to properly link the !sfx command. Go to Actions tab and select it from the list.
+4. Find the Sub-Action "Run a Program". Double-click it to edit.
+<img width="1660" height="718" alt="image" src="https://github.com/user-attachments/assets/f8c18f9a-3c65-44d1-962a-5bd853809383" />
+
+5. We now need to point it towards the directory where you unzipped the script. Adjust both the `Target` and `Working Directory` accordingly.  
+<img width="600" height="571" alt="image" src="https://github.com/user-attachments/assets/fd5e2d29-9fc7-4061-9205-0eadeac03203" />
+
+IF you installed the optional Kick.bot plugin also import `streamerbot_imports/streamerbot_KICKs` the same way. Discard whatever sub actions you're not going to use after the import.
 
 
 ## Optional: Setup local SFX files
