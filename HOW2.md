@@ -22,6 +22,7 @@ Note: This folder contains a file `config.json` which we will be updating in a f
 2. When asked, choose the "Creative" platform (not sure if it asks everyone, but it's the only obvious choice with "Sound Effects" listed).
 3. After being done, go to Profile > API Keys (or [click here](https://elevenlabs.io/app/developers/api-keys)).
 4. Create a new key. You only need to grant access to "Sound Effects".
+<img width="523" height="560" alt="image" src="https://github.com/user-attachments/assets/56f47404-50e7-4e98-9fe8-977c25d1c66d" />
 5. Copy the presented Key and paste it inside the quotes for `elevenlabs_api_key` in the `config.json`.
 
 ## Step 3: OBS Setup
