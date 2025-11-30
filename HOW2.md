@@ -14,6 +14,7 @@ The credit System is Setup for how a certain person thought he'd do it --> donat
 ## Step 1: Download the AI SFX logic and optional files
 1. Download https://github.com/ft78crdl/KICK-ELEVENLABS-SFX/archive/refs/heads/main.zip  
 2. Unzip wherever you want to keep it (eg. C:\Apps\StreamerBotSFX).  
+
 Note: This folder contains a file `config.json` which we will be updating in a few of the following steps. Open it in the Text editor to do so.
 
 ## Step 2: ElevenLabs API Setup
