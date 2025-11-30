@@ -33,7 +33,7 @@ First we need to make sure that the script can Control your OBS Scenes. For that
 1. In OBS, go to Tools > WebSocket Server Settings.
 2. Enable the WebSocket server.
 3. Copy the Server Password and paste this password into your `config.json` file under `obs_password`.  
-_4. If your Server port is something other than 4455 then also Change the number listed in the config for "obs_port"_
+4. _If your Server port is something other than 4455 then also Change the number listed in the config for `obs_port`_
 
 ### Create the Sources
 1. Create a Group in your scene named `SFX`.
