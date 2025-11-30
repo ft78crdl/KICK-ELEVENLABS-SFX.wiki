@@ -1,7 +1,6 @@
 # Usage/tips
 ## Generate SFX
 Enter `!sfx whatever the prompt you want`. If it matches a preset MP3 SFX it will play it instead.  
-Credits will only be docked if the generation was successful. 
 
 ## Check current credits
 Enter [`!points`/`!pts`/`!credits`/`!cred`] and you'll get a reply with how many credits you currently own.
@@ -15,5 +14,4 @@ You can edit points from within Streamer.bot. I didn't make a command. The credi
 
 Then switch to the "persistent user globals" tab and select whatever user you want or add them (if they're not listed yet). Then either edit the `userPoints` variable to the desired value or add it in:
 <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/2a3d7f95-2a92-45dd-99c0-20a3d5d598a4" />
-
 
