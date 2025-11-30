@@ -3,6 +3,9 @@
 Enter `!sfx whatever the prompt you want`. If it matches a preset MP3 SFX it will play it instead.  
 Credits will only be docked if the generation was successful. 
 
+## Check current credits
+Enter `!points` and you'll get a reply with how many credits you currently own.
+
 ## Enable/disable SFX
 Enter `!sfxon` or `!sfxoff` respectively in chat (limited to mods).
 
