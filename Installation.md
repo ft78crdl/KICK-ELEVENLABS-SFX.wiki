@@ -101,6 +101,9 @@ You should be getting the commands added:
   
 IF you installed the optional Kick.bot plugin also import `streamerbot_imports/streamerbot_KICKs` the same way. Discard whatever sub actions you're not going to use after the import.
 
+## Step 5: Verify setup
+
+
 
 ## Optional: Setup local SFX files
 You can spice things up (or save money) by using local SFX files. This is entirely optional and only partially makes sense to handle with the script but it's there as a functionality.  
