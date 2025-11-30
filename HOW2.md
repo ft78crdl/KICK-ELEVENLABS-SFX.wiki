@@ -1,5 +1,5 @@
 # AI SFX Command for Kick.com (OBS + Streamer.bot)
-
+## Intro
 > [!NOTE]
 > This is vibe coded slop I did to see how hard it could be to implement. Sharing this in hopes to see some creative use in future streams from People.  
 > I more or less verified if things would work if you followed these steps but I'm also aware I'm typing this for like 2 people. HMU if you struggle.
