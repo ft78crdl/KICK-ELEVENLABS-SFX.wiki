@@ -41,12 +41,14 @@ First we need to make sure that the script can Control your OBS Scenes. For that
    1. Text Source (GDI+): Name it `SFX Prompt Text` _(add whatever placeholder text you want)_.
    2. Text Source (GDI+): Name it `SFX Prompt Sender` _(add whatever placeholder text you want)_.
    3. Media Source: Name it `SFX Audio 1`. Tick "Restart playback when sources becomes active".
-3. Go to Advanced Audio Properties (cog icon in mixer) → Set SFX Audio 1 to "Monitor and Output" (so you can hear it too). (If not visible untick "Active source only".) 
-<img width="352" height="257" alt="image" src="https://github.com/user-attachments/assets/829d3da2-aa94-4bce-8209-87fa22a68b7e" />
+3. Adjust things to however you want them to look. You can also add images to the group, etc.
+4. Once done set the state of the group to hidden but leave the rest within visible (click the "eye" icon). 
+<img width="298" height="257" alt="image" src="https://github.com/user-attachments/assets/e7d26223-997e-4660-9369-1945b770b210" />
+
+5. Now we need to make sure we hear the SFX too. Go to Advanced Audio Properties (cog icon in mixer) → Set SFX Audio 1 to "Monitor and Output".  
+<img width="352" height="257" alt="image" src="https://github.com/user-attachments/assets/829d3da2-aa94-4bce-8209-87fa22a68b7e" />  
+
+(If not visible untick "Active source only".) 
 <img width="1100" height="340" alt="image" src="https://github.com/user-attachments/assets/4b70ccd8-cb3a-4562-a14d-290aa0d51e3e" />
 
 _I'm assuming you did a similar setup already for Kickbot TTS and have set the monitor device in the OBS settings. Otherwise do that now._  
-4. Adjust things to however you want them to look. You can also add images to the group, etc.
-5. Once done set the state of the group to hidden but leave the rest within visible (click the "eye" icon). 
-<img width="298" height="257" alt="image" src="https://github.com/user-attachments/assets/e7d26223-997e-4660-9369-1945b770b210" />
-
