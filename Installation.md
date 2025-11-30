@@ -97,12 +97,13 @@ You should be getting the commands added:
 
 5. We now need to point it towards the directory where you unzipped the script and `streamerbotsfx.exe`. Adjust both the `Target` and `Working Directory` accordingly.  
 <img width="600" height="571" alt="image" src="https://github.com/user-attachments/assets/fd5e2d29-9fc7-4061-9205-0eadeac03203" />
-
+  
+  
 IF you installed the optional Kick.bot plugin also import `streamerbot_imports/streamerbot_KICKs` the same way. Discard whatever sub actions you're not going to use after the import.
 
 
 ## Optional: Setup local SFX files
 You can spice things up (or save money) by using local SFX files. This is entirely optional and only partially makes sense to handle with the script but it's there as a functionality.  
 Place whatever .mp3 you want to use in the `/sfx_library` sub directory where you extracted the script and then add them in the `library_map` section of the `config.json`. Enter the prompt you want it to trigger and the filename.  
-Example: "airhorn": "my_airhorn_sound.mp3". Now, if you type "!sfx airhorn", it will play that file instead of generating the effect.  
+Example: `"airhorn": "my_airhorn_sound.mp3"`. Now, if you type "!sfx airhorn", it will play that file instead of generating the effect.  
 (The OBS playback length will be set dynamically to match your mp3 and bypasses the generated length set otherwise.)
