@@ -65,7 +65,7 @@ Streamer.bot is a cool little software that allows you tons of control over stre
 
 ### Basic setup   
 1. Download [Streamer.bot](https://streamer.bot/api/releases/streamer.bot/1.0.1/download) (Version 1.X.X).
-2. Setup the Streamer.bot login integration (required to use the KICK functions), etc. --> In general just follow their [Wiki](https://docs.streamer.bot/get-started/installation)[2](https://docs.streamer.bot/get-started/setup).
+2. Setup the Streamer.bot login integration (required to use the KICK functions), etc. --> In general just follow their [Wiki](https://docs.streamer.bot/get-started/installation) [2](https://docs.streamer.bot/get-started/setup).
 3. You have the choice of using a bot account to send the messages as, which just means setting up another KICK account with whatever name you desire. (Recommended)
 
 ### Optional: KICK plugin for additional functions
@@ -96,7 +96,7 @@ You should be getting the commands added:
 <img width="1660" height="718" alt="image" src="https://github.com/user-attachments/assets/f8c18f9a-3c65-44d1-962a-5bd853809383" />
 
 5. We now need to point it towards the directory where you unzipped the script and `streamerbotsfx.exe`. Adjust both the `Target` and `Working Directory` accordingly.  
-<img width="600" height="571" alt="image" src="https://github.com/user-attachments/assets/fd5e2d29-9fc7-4061-9205-0eadeac03203" />
+<img width="600" height="571" alt="image" src="https://github.com/user-attachments/assets/fd5e2d29-9fc7-4061-9205-0eadeac03203" />  
   
   
 IF you installed the optional Kick.bot plugin also import `streamerbot_imports/streamerbot_KICKs` the same way. Discard whatever sub actions you're not going to use after the import.
