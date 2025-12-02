@@ -59,7 +59,7 @@ _I'm assuming you did a similar setup already for Kickbot TTS and have set the m
 _*the group and SFX name can be changed in the config.json but there is probably no reason to name them differently._
 
 
-## Step 4: Streamer.bot setup
+## Step 4: Streamer.bot Setup
 Streamer.bot is a cool little software that allows you tons of control over stream interactions. I'd recommend it even outside of this use case, though you gotta be less lazy than when using something like Streamlabs.  
 
 ### Basic setup   
@@ -71,20 +71,6 @@ Streamer.bot is a cool little software that allows you tons of control over stre
 
 4. You have the choice of using a bot account to send the messages as, which just means setting up another KICK account with whatever name you desire. To do so log into that account before clicking the said login button (Recommended)
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/d7da00a0-d540-41e3-9ea1-a280c0d64ce8" />
-
-
-### Optional: KICK plugin for additional functions
-The native integration is still in active development. KICKs are not yet tracked. If you want to use those, or other things like channel point redeems we need the community kick.bot.  
-(Close Streamer.bot when installing it.)
-
-1. Download [Kick.bot plugin](https://github.com/Sehelitar/Kick.bot/releases/download/v1.1.0/Kick.bot-v1.1.0.1_SB-v1.0.zip) (for "SB-v1.0").
-2. Follow the instructions as seen [here](https://github.com/Sehelitar/Kick.bot/wiki/Installation).
-3. ^Since the screenshots are a bit outdated; make sure to extract the files directory into a subfolder `dlls` (create if required).
-4. Start Streamer.bot and click "Import" at the top and locate the `actions.txt` which is within the `dlls` subdirectory. Open it and copy paste it or drag and drop it on the import window. 
-<img width="900" height="674" alt="image" src="https://github.com/user-attachments/assets/932a6fde-168a-47d4-8c4d-429bdaf2eb05" />
-
-5. It should ask you to sign in as well, do that. If not prompted reopen Streamer.bot again. (If you sign in through Google or another OpenID service you need to manually reset your password if you don't have it.)
-<img width="540" height="248" alt="image" src="https://github.com/user-attachments/assets/02846eaa-a033-4d9c-ad5c-76f16cb2e5e8" />
 
 
 ### Import chat commands & logic
@@ -115,10 +101,23 @@ You should be getting the commands added:
 7. Do the same for the "Read Line (1) from (sfx_status.txt)" and point it towards the text file.
 <img width="600" height="315" alt="image" src="https://github.com/user-attachments/assets/f96e9e10-c996-4067-86b5-2ce786f7a407" />
 
-8. (OPTIONAL) IF you installed the optional Kick.bot plugin also import `streamerbot_imports/streamerbot_KICKs` the same way. 
+### Optional: KICK plugin for additional functions
+The native integration is still in active development. KICKs are not yet tracked. If you want to use those, or other things like channel point redeems we need the community kick.bot.  
+(Close Streamer.bot when installing it.)
+
+1. Download [Kick.bot plugin](https://github.com/Sehelitar/Kick.bot/releases/download/v1.1.0/Kick.bot-v1.1.0.1_SB-v1.0.zip) (for "SB-v1.0").
+2. Follow the instructions as seen [here](https://github.com/Sehelitar/Kick.bot/wiki/Installation).
+3. ^Since the screenshots are a bit outdated; make sure to extract the files directory into a subfolder `dlls` (create if required).
+4. Start Streamer.bot and click "Import" at the top and locate the `actions.txt` which is within the `dlls` subdirectory. Open it and copy paste it or drag and drop it on the import window. 
+<img width="900" height="674" alt="image" src="https://github.com/user-attachments/assets/932a6fde-168a-47d4-8c4d-429bdaf2eb05" />
+
+5. It should ask you to sign in as well, do that. If not prompted reopen Streamer.bot again. (If you sign in through Google or another OpenID service you need to manually reset your password if you don't have it.)
+<img width="540" height="248" alt="image" src="https://github.com/user-attachments/assets/02846eaa-a033-4d9c-ad5c-76f16cb2e5e8" />
+
+6. Now click "Import" on top and load the `streamerbot_imports/streamerbot_KICKs` from within the initial script directory. See the previous "Import chat commands & logic" if you need a reminder of how to.
 
 
-## Step 5: Verify setup
+## Step 5: Verify Setup
 1. The easiest way to verify the setup is to assign yourself some credits to play with. Go to "Global Variables" on top.
 <img width="758" height="97" alt="image" src="https://github.com/user-attachments/assets/e5138908-5345-4530-8549-3dcc8362c35f" />
 
