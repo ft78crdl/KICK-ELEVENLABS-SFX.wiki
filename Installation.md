@@ -91,6 +91,8 @@ The native integration is still in active development. KICKs are not yet tracked
 This should hopefully run smooth if you got the prerequisites done...
 
 1. In Streamer.bot, click Import (top bar).
+<img width="272" height="90" alt="image" src="https://github.com/user-attachments/assets/167be426-125c-4eaf-8318-3654fda72d6b" />
+
 2. Navigate to the `streamerbot_imports/streamerbot_commands` file included with the initial script download and either copy and paste it in the dialog or drag and drop it to import the things.
 <img width="900" height="674" alt="image" src="https://github.com/user-attachments/assets/bfab44cf-cb2f-40b0-acbb-e4b879340532" />
 
