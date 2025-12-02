@@ -113,7 +113,7 @@ The native integration is still in active development. KICKs are not yet tracked
 4. Start Streamer.bot and click "Import" at the top and locate the `actions.txt` which is within the `dlls` subdirectory. Open it and copy paste it or drag and drop it on the import window. 
 <img width="900" height="674" alt="image" src="https://github.com/user-attachments/assets/932a6fde-168a-47d4-8c4d-429bdaf2eb05" />
 
-5. It should ask you to sign in as well, do that. If not prompted reopen Streamer.bot again. (If you sign in through Google or another OpenID service you need to manually reset your password if you don't have it.)
+5. It should ask you to sign in as well, do that. If not prompted reopen Streamer.bot again. (If you sign in through Google or another OpenID service you need to manually reset your password if you don't have it.) Needs at least the "Broadcaster Account" and again optional the "Bot Account".
 <img width="540" height="248" alt="image" src="https://github.com/user-attachments/assets/02846eaa-a033-4d9c-ad5c-76f16cb2e5e8" />
 
 6. Now click "Import" on top and load the `streamerbot_imports/streamerbot_KICKs` from within the initial script directory. See the previous "Import chat commands & logic" if you need a reminder of how to.
