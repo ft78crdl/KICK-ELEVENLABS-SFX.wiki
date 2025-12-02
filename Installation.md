@@ -3,18 +3,18 @@
 > **Note:** This is "vibe coded slop" I did to see how hard it could be to implement. Sharing this in hopes to see some creative use in future streams.
 > I verified it works if you follow these steps, but I'm writing this for like 2 people. HMU if you struggle.
 
-You will need an API key from ElevenLabs. There is a free Option but you will likely exhaust this very quickly (especially if you want generations longer than 5-10 seconds).  
---> Unless you are expecting People to use this regularly it might not be worth your Troubles.   
-Be Aware that unless you go to the ['creator tier'](https://elevenlabs.io/pricing?price.section=sound_effects&price.api=true#pricing-table) you are stuck with the fixed amount of gens/month with that Account (you COULD create additional ones but I don't know how they go about those).
+You will need an API key from ElevenLabs. There is a free option but you will likely exhaust this very quickly (especially if you want generations longer than 5-10 seconds).  
+--> Unless you are expecting people to use this regularly it might not be worth your troubles.   
+Be aware that unless you go to the ['creator tier'](https://elevenlabs.io/pricing?price.section=sound_effects&price.api=true#pricing-table) you are stuck with the fixed amount of gens/month with that account (you COULD create additional ones but I don't know how they go about those).
 
-The credit System is Setup for how a certain person thought he'd do it --> donate KICKs = you get SFX credit. With this in mind certain steps of the setup can be simplified or be tweaked eg. just limit the commands to Subs, add a cooldown to the command instead, Kofi buy in, channel points redeem or also ie. Award credits for Subs.
+The credit system is set up for how a certain person thought he'd do it --> donate KICKs = you get SFX credit. With this in mind certain steps of the setup can be simplified or be tweaked eg. just limit the commands to Subs, add a cooldown to the command instead, Ko-fi buy in, channel points redeem or also e.g. Award credits for Subs.
 
 
 ## Step 1: Download the AI SFX logic and optional files
 1. Download https://github.com/ft78crdl/KICK-ELEVENLABS-SFX/archive/refs/heads/main.zip  
 2. Unzip wherever you want to keep it (eg. C:\Apps\StreamerBotSFX).  
 
-Note: This folder contains a file `config.json` which we will be updating in a few of the following steps. Open it in the Text editor to do so.
+Note: This folder contains a file `config.json` which we will be updating in a few of the following steps. Open it in the text editor to do so.
 
 
 ## Step 2: ElevenLabs API Setup
@@ -24,17 +24,17 @@ Note: This folder contains a file `config.json` which we will be updating in a f
 4. Create a new key. You only need to grant access to "Sound Effects".  
 <img width="523" height="560" alt="image" src="https://github.com/user-attachments/assets/56f47404-50e7-4e98-9fe8-977c25d1c66d" />  
 
-5. Copy the presented Key you get after creating and paste it inside the quotes for `elevenlabs_api_key` in the `config.json`.
+5. Copy the presented key you get after creating and paste it inside the quotes for `elevenlabs_api_key` in the `config.json`.
 
 
 ## Step 3: OBS Setup
 ### Enable WebSocket
-First we need to make sure that the script can Control your OBS Scenes. For that we need to enable the websocket.
+First we need to make sure that the script can control your OBS Scenes. For that we need to enable the WebSocket.
 
 1. In OBS, go to Tools > WebSocket Server Settings.
 2. Enable the WebSocket server.
 3. Copy the Server Password and paste this password into your `config.json` file under `obs_password`.  
-4. _If your Server port is something other than 4455 then also Change the number listed in the config for `obs_port`_
+4. _If your Server port is something other than 4455 then also change the number listed in the config for `obs_port`_
 
 ### Create the Sources in the OBS scene
 Next we will be creating the overlay in OBS which will play the SFX.
@@ -43,7 +43,7 @@ Next we will be creating the overlay in OBS which will play the SFX.
 2. Inside that group, add:
    1. Text Source (GDI+): Name it `SFX Prompt Text` _(add whatever placeholder text you want)_.
    2. Text Source (GDI+): Name it `SFX Prompt Sender` _(add whatever placeholder text you want)_.
-   3. Media Source: Name it `SFX Audio 1`. Tick "Restart playback when sources becomes active".
+   3. Media Source: Name it `SFX Audio 1`. Tick "Restart playback when source becomes active".
 3. Adjust things to however you want them to look. You can also add images to the group, etc. _(Sadly there is no easy way to share OBS elements with others.)_
 4. Once done set the state of the group to hidden but leave the rest within visible (click the "eye" icon). 
 <img width="298" height="257" alt="image" src="https://github.com/user-attachments/assets/e7d26223-997e-4660-9369-1945b770b210" />
@@ -76,7 +76,7 @@ Streamer.bot is a cool little software that allows you tons of control over stre
 ### Import chat commands & logic
 This should hopefully run smooth if you got the prerequisites done...
 
-1. In Streamer.bot, click Import (top bar).
+1. In Streamer.bot, click "Import" (top bar).
 <img width="272" height="90" alt="image" src="https://github.com/user-attachments/assets/167be426-125c-4eaf-8318-3654fda72d6b" />
 
 2. Navigate to the `streamerbot_imports/streamerbot_commands` file included with the initial script download and either copy and paste it in the dialog or drag and drop it to import the things.
@@ -88,7 +88,7 @@ You should be getting the commands added:
 * `!sfxon` - to enable SFX
 * `!sfxoff` - to disable SFX
 
-3. The commands end up being disabled after importing. Go to "Commands" and enable them all through the right click option.
+3. The commands will be imported as "disabled" so go to "Commands" and enable them all through the right click option.
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/b1f11963-49df-46f8-b648-42fea45ff430" />
 
 4. Now we need to link the !sfx command to the script executable. Go to "Actions" tab and select it from the list.
@@ -101,7 +101,7 @@ You should be getting the commands added:
 7. Do the same for the "Read Line (1) from (sfx_status.txt)" and point it towards the text file.
 <img width="600" height="315" alt="image" src="https://github.com/user-attachments/assets/f96e9e10-c996-4067-86b5-2ce786f7a407" />
 
-### Optional: KICK plugin for additional functions
+### Optional: Kick.bot plugin for additional functions
 The native integration is still in active development. KICKs are not yet tracked. If you want to use those, or other things like channel point redeems we need the community kick.bot.  
 (Close Streamer.bot when installing it.)
 
@@ -140,6 +140,6 @@ As for when things don't work:
 
 ## Optional: Setup local SFX files
 You can spice things up (or save money) by using local SFX files. This is entirely optional and only partially makes sense to handle with the script but it's there as a functionality.  
-Place whatever .mp3 you want to use in the `/sfx_library` sub directory where you extracted the script and then add them in the `library_map` section of the `config.json`. Enter the prompt you want it to trigger and the filename.  
+Place whatever .mp3 you want to use in the `/sfx_library` subdirectory where you extracted the script and then add them in the `library_map` section of the `config.json`. Enter the prompt you want it to trigger and the filename.  
 Example: `"airhorn": "my_airhorn_sound.mp3"`. Now, if you type "!sfx airhorn", it will play that file instead of generating the effect.  
 (The OBS playback length will be set dynamically to match your mp3 and bypasses the generated length set otherwise.)
