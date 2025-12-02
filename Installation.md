@@ -7,7 +7,7 @@ You will need an API key from ElevenLabs. There is a free Option but you will li
 --> Unless you are expecting People to use this regularly it might not be worth your Troubles.   
 Be Aware that unless you go to the ['creator tier'](https://elevenlabs.io/pricing?price.section=sound_effects&price.api=true#pricing-table) you are stuck with the fixed amount of gens/month with that Account (you COULD create additional ones but I don't know how they go about those).
 
-The credit System is Setup for how a certain person thought he'd do it --> donate KICKs = you get SFX credit. With this in mind certain steps of the setup can be simplified or be tweaked eg. just limit the commands to Subs, add a cooldown to the command instead or also Award credits for Subs.
+The credit System is Setup for how a certain person thought he'd do it --> donate KICKs = you get SFX credit. With this in mind certain steps of the setup can be simplified or be tweaked eg. just limit the commands to Subs, add a cooldown to the command instead, Kofi buy in, channel points redeem or also ie. Award credits for Subs.
 
 
 ## Step 1: Download the AI SFX logic and optional files
@@ -44,7 +44,7 @@ Next we will be creating the overlay in OBS which will play the SFX.
    1. Text Source (GDI+): Name it `SFX Prompt Text` _(add whatever placeholder text you want)_.
    2. Text Source (GDI+): Name it `SFX Prompt Sender` _(add whatever placeholder text you want)_.
    3. Media Source: Name it `SFX Audio 1`. Tick "Restart playback when sources becomes active".
-3. Adjust things to however you want them to look. You can also add images to the group, etc.
+3. Adjust things to however you want them to look. You can also add images to the group, etc. _(Sadly there is no easy way to share OBS elements with others.)_
 4. Once done set the state of the group to hidden but leave the rest within visible (click the "eye" icon). 
 <img width="298" height="257" alt="image" src="https://github.com/user-attachments/assets/e7d26223-997e-4660-9369-1945b770b210" />
 
@@ -111,9 +111,11 @@ You should be getting the commands added:
 
 6. Point it towards the directory where you unzipped the script and `streamerbotsfx.exe`. Adjust both the `Target` and `Working Directory` accordingly.  
 <img width="600" height="571" alt="image" src="https://github.com/user-attachments/assets/fd5e2d29-9fc7-4061-9205-0eadeac03203" />  
-  
-  
-IF you installed the optional Kick.bot plugin also import `streamerbot_imports/streamerbot_KICKs` the same way. Discard whatever sub actions you're not going to use after the import.
+
+7. Do the same for the "Read Line (1) from (sfx_status.txt)" and point it towards the text file.
+<img width="600" height="315" alt="image" src="https://github.com/user-attachments/assets/f96e9e10-c996-4067-86b5-2ce786f7a407" />
+
+8. (OPTIONAL) IF you installed the optional Kick.bot plugin also import `streamerbot_imports/streamerbot_KICKs` the same way. 
 
 
 ## Step 5: Verify setup
