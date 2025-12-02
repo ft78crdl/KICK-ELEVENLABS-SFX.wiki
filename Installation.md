@@ -79,16 +79,20 @@ The native integration is still in active development. KICKs are not yet tracked
 
 1. Download [Kick.bot plugin](https://github.com/Sehelitar/Kick.bot/releases/download/v1.1.0/Kick.bot-v1.1.0.1_SB-v1.0.zip) (for "SB-v1.0").
 2. Follow the instructions as seen [here](https://github.com/Sehelitar/Kick.bot/wiki/Installation).
-3. ^Since the screenshots are a bit outdated; make sure to extract the files into a subfolder `dlls` (create if required).
-4. Start Streamer.bot and click "Import" at the top and locate the `actions.txt` which is within the `dlls` subdirectory.
-5. In "Action & queues" right click the KickBot thing as outlined in the manual and activate the dll.
-6. It should ask you to sign in as well, do that. If not prompted reopen Streamer.bot again.
+3. ^Since the screenshots are a bit outdated; make sure to extract the files directory into a subfolder `dlls` (create if required).
+4. Start Streamer.bot and click "Import" at the top and locate the `actions.txt` which is within the `dlls` subdirectory. Open it and copy paste it or drag and drop it on the import window. 
+<img width="900" height="674" alt="image" src="https://github.com/user-attachments/assets/932a6fde-168a-47d4-8c4d-429bdaf2eb05" />
 
-### Import commands & logic
+5. It should ask you to sign in as well, do that. If not prompted reopen Streamer.bot again. (If you sign in through Google or another OpenID service you need to manually reset your password if you don't have it.)
+<img width="540" height="248" alt="image" src="https://github.com/user-attachments/assets/02846eaa-a033-4d9c-ad5c-76f16cb2e5e8" />
+
+
+### Import chat commands & logic
 This should hopefully run smooth if you got the prerequisites done...
 
 1. In Streamer.bot, click Import (top bar).
-2. Open the `streamerbot_imports/streamerbot_commands` file included with the initial script download and import the things.
+2. Navigate to the `streamerbot_imports/streamerbot_commands` file included with the initial script download and either copy and paste it in the dialog or drag and drop it to import the things.
+<img width="900" height="674" alt="image" src="https://github.com/user-attachments/assets/bfab44cf-cb2f-40b0-acbb-e4b879340532" />
 
 You should be getting the commands added:
 * `!points` - will tell the users how many credits they have
@@ -96,18 +100,39 @@ You should be getting the commands added:
 * `!sfxon` - to enable SFX
 * `!sfxoff` - to disable SFX
 
-3. Now we need to properly link the !sfx command. Go to Actions tab and select it from the list.
-4. Find the Sub-Action "Run a Program". Double-click it to edit.
+3. The commands end up being disabled after importing. Go to "Commands" and enable them all through the right click option.
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/b1f11963-49df-46f8-b648-42fea45ff430" />
+
+4. Now we need to link the !sfx command to the script executable. Go to "Actions" tab and select it from the list.
+5. Find the Sub-Action "Run a Program". Double-click it to edit.
 <img width="1660" height="718" alt="image" src="https://github.com/user-attachments/assets/f8c18f9a-3c65-44d1-962a-5bd853809383" />
 
-5. We now need to point it towards the directory where you unzipped the script and `streamerbotsfx.exe`. Adjust both the `Target` and `Working Directory` accordingly.  
+6. Point it towards the directory where you unzipped the script and `streamerbotsfx.exe`. Adjust both the `Target` and `Working Directory` accordingly.  
 <img width="600" height="571" alt="image" src="https://github.com/user-attachments/assets/fd5e2d29-9fc7-4061-9205-0eadeac03203" />  
   
   
 IF you installed the optional Kick.bot plugin also import `streamerbot_imports/streamerbot_KICKs` the same way. Discard whatever sub actions you're not going to use after the import.
 
-## Step 5: Verify setup
 
+## Step 5: Verify setup
+1. The easiest way to verify the setup is to assign yourself some credits to play with. Go to "Global Variables" on top.
+<img width="758" height="97" alt="image" src="https://github.com/user-attachments/assets/e5138908-5345-4530-8549-3dcc8362c35f" />
+
+2. Switch to the "Persisted User Globals" tab and click "Add User" and search yourself in the list.
+<img width="816" height="512" alt="image" src="https://github.com/user-attachments/assets/770d241b-8473-4534-8a09-72d7449758f3" />
+
+3. Right click in the body and select "Add Variable".
+<img width="199" height="118" alt="image" src="https://github.com/user-attachments/assets/4fc1bb63-3fd2-43a5-9d08-a3c7d6bab73d" />
+
+4. Name it userPoints and assign whatever count you want.
+<img width="600" height="202" alt="image" src="https://github.com/user-attachments/assets/0c10f124-96cf-4228-bdde-902a496befea" />
+
+5. Make sure everything is running; OBS, Streamer.bot - and use prompt whatever you like in Kick chat. You don't need to be live to trigger it.
+
+As for when things don't work:
+* If the script fails you should get an error message popup.
+* There is also an error log at `StreamerBotSFX\logs\sfx_log.txt`.
+* In Streamer.bo under "Action & Queues" > "Action History" will be a log of tracked events.
 
 
 ## Optional: Setup local SFX files
