@@ -126,15 +126,15 @@ IF you installed the optional Kick.bot plugin also import `streamerbot_imports/s
 3. Right click in the body and select "Add Variable".
 <img width="199" height="118" alt="image" src="https://github.com/user-attachments/assets/4fc1bb63-3fd2-43a5-9d08-a3c7d6bab73d" />
 
-4. Name it userPoints and assign whatever count you want.
+4. Name it `userPoints` and assign whatever count you want.
 <img width="600" height="202" alt="image" src="https://github.com/user-attachments/assets/0c10f124-96cf-4228-bdde-902a496befea" />
 
-5. Make sure everything is running; OBS, Streamer.bot - and use prompt whatever you like in Kick chat. You don't need to be live to trigger it.
+5. Make sure everything is running; OBS, Streamer.bot. `!sfx prompt` whatever you like in Kick chat. You don't need to be live to trigger it.
 
 As for when things don't work:
 * If the script fails you should get an error message popup.
 * There is also an error log at `StreamerBotSFX\logs\sfx_log.txt`.
-* In Streamer.bo under "Action & Queues" > "Action History" will be a log of tracked events.
+* In Streamer.bot under "Action & Queues" > "Action History" will be a log of tracked events.
 
 
 ## Optional: Setup local SFX files
