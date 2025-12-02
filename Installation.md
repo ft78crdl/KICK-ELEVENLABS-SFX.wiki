@@ -64,8 +64,14 @@ Streamer.bot is a cool little software that allows you tons of control over stre
 
 ### Basic setup   
 1. Download [Streamer.bot](https://streamer.bot/api/releases/streamer.bot/1.0.1/download) (Version 1.X.X).
-2. Setup the Streamer.bot login integration (required to use the KICK functions), etc. --> In general just follow their [Wiki](https://docs.streamer.bot/get-started/installation) [2](https://docs.streamer.bot/get-started/setup).
-3. You have the choice of using a bot account to send the messages as, which just means setting up another KICK account with whatever name you desire. (Recommended)
+2. Start Streamer.bot.exe.
+3. Setup the Streamer.bot login integration (required to use the KICK functions), etc. --> In general just follow their [Wiki](https://docs.streamer.bot/get-started/installation) [2](https://docs.streamer.bot/get-started/setup).
+<img width="362" height="191" alt="image" src="https://github.com/user-attachments/assets/9bda60f4-5d36-4ee6-a2a0-28f67a14c7dd" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/dcd4dbfb-4042-4a85-86c2-59c64c6c716e" />
+
+4. You have the choice of using a bot account to send the messages as, which just means setting up another KICK account with whatever name you desire. To do so log into that account before clicking the said login button (Recommended)
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/d7da00a0-d540-41e3-9ea1-a280c0d64ce8" />
+
 
 ### Optional: KICK plugin for additional functions
 The native integration is still in active development. KICKs are not yet tracked. If you want to use those, or other things like channel point redeems we need the community kick.bot.  
