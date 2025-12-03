@@ -142,7 +142,9 @@ As for when things don't work:
 
 ## Optional: Setup local SFX files
 You can spice things up (or save money) by using local SFX files. This is entirely optional and only partially makes sense to handle with the script but it's there as a functionality.  
+
 Place whatever .mp3 you want to use in the `/sfx_library` subdirectory where you extracted the script. They will be triggered by it's exact file name!
 To help people find them import the following !sounds command into Streamer.bot like you did with others before: `streamerbot_imports\streamerbot_subs`  
 If no sounds are playing make sure you didn't set `enable_local_library` to `false` in the config.json.
+
 (The OBS playback length will be set dynamically to match your mp3 and bypasses the generated length set otherwise.)
