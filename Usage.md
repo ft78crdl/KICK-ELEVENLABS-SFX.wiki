@@ -17,3 +17,9 @@ Then switch to the "persistent user globals" tab and select whatever user you wa
 
 ## Customize length of generated SFX
 Open the `config.json` in an editor and change the `max_duration` value to X seconds (default is 20).
+
+## Elevenlabs prompt influence
+This is [defined](https://audio-generation-plugin.com/elevenlabs-mastering-sound-effect-prompts/) by them the following way:  
+Prompt Influence Slider: This controls how closely the AI adheres to your prompt. A higher setting means the AI will try to match your description exactly, while a lower setting allows for more creative interpretation. Experiment with this to find the perfect balance between precision and unexpected creativity.  
+  
+To change it open `config.json` in an editor and adjust `prompt_influence` to something between 0.0 and 1.0. Fishtank supposedly uses a value above 0.5.
