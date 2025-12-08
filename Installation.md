@@ -39,7 +39,8 @@ First we need to make sure that the script can control your OBS Scenes. For that
 4. _If your Server port is something other than 4455 then also change the number listed in the config for `obs_port`_
 
 ### Create the Sources in the OBS scene
-Next we will be creating the overlay in OBS which will play the SFX. _(Please name them as listed as they're called by those names by the script.)_
+Next we will be creating the overlay in OBS which will play the SFX.  
+_(Please name them as listed as they're called by those names by the script.)_
 
 1. Create a Group in your scene named `SFX`*.
 2. Inside that group, add:
