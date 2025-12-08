@@ -33,6 +33,8 @@ First we need to make sure that the script can control your OBS Scenes. For that
 
 1. In OBS, go to Tools > WebSocket Server Settings.
 2. Enable the WebSocket server.
+<img width="677" height="632" alt="image" src="https://github.com/user-attachments/assets/f6b8496e-70ca-435d-8195-f6f501f270db" />
+
 3. Copy the Server Password and paste this password into your `config.json` file under `obs_password`.  
 4. _If your Server port is something other than 4455 then also change the number listed in the config for `obs_port`_
 
