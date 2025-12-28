@@ -1,4 +1,3 @@
-# Available Commands
 ## !sfx
 `!sfx whatever the prompt you want` to request a SFX. If the prompt matches a local sound name (see !sounds) it will prioritize that one instead.  
 A plain `!sfx` lists help on how to use it.
