@@ -46,3 +46,16 @@ The credits are stored as a "persistent global user variable". To see those open
 
 Then switch to the "persistent user globals" tab and select whatever user you want or add them (if they're not listed yet). Then either edit the `userPoints` variable to the desired value or add it in:  
 <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/2a3d7f95-2a92-45dd-99c0-20a3d5d598a4" />
+
+## Widget overlays
+See the general (AI) help regarding the visual overlay [here](https://github.com/ft78crdl/KICK-ELEVENLABS-SFX/tree/main/templates/overlays).  
+People have not been using the overlays in V1 so the option is here with some presets and placement options but it's now harder to customize yourself. If you got a vision just let AI generate one for you based off existing ones and a screenshot of how it should look...
+
+## Portability
+You can use the widget from your computer on your local network on mobile with the network address listed at the startup of `run.bat`:
+````
+2025-12-28 13:24:55,123 - INFO -   Widget URLs (add as Browser Source):
+2025-12-28 13:24:55,123 - INFO -     Local:    http://127.0.0.1:5123/
+2025-12-28 13:24:55,123 - INFO -     Network:  http://192.168.X.XX:5123/
+````
+If you know what you are doing you can also publish the service against the internet and use it from everywhere, or host it on an external service. I'm however not offering support for this and will be too difficult for most... Ask AI...
