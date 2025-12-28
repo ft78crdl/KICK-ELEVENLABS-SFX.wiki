@@ -64,22 +64,13 @@ This should hopefully run smooth if you got the prerequisites done...
 <img width="272" height="90" alt="image" src="https://github.com/user-attachments/assets/167be426-125c-4eaf-8318-3654fda72d6b" />
 
 2. Navigate to the `streamerbot_imports/streamerbot_commands` file included with the initial script download and either copy and paste it in the dialog or drag and drop it to import the things.
-<img width="900" height="674" alt="image" src="https://github.com/user-attachments/assets/bfab44cf-cb2f-40b0-acbb-e4b879340532" />
+<img width="900" height="674" alt="image" src="https://github.com/user-attachments/assets/f5fc9bda-d5ec-45d4-ae91-abaef34e197c" />
 
 You should be getting the [commands](https://github.com/ft78crdl/KICK-ELEVENLABS-SFX/wiki/Commands) added.
 
 3. The commands will be imported as "disabled" so go to "Commands" and enable them all through the right click option.
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/b1f11963-49df-46f8-b648-42fea45ff430" />
 
-4. Now we need to link the !sfx command to the script executable. Go to "Actions" tab and select it from the list.
-5. Find the Sub-Action "Run a Program". Double-click it to edit.
-<img width="1660" height="718" alt="image" src="https://github.com/user-attachments/assets/f8c18f9a-3c65-44d1-962a-5bd853809383" />
-
-6. Point it towards the directory where you unzipped the script and `streamerbotsfx.exe`. Adjust both the `Target` and `Working Directory` accordingly.  
-<img width="600" height="571" alt="image" src="https://github.com/user-attachments/assets/fd5e2d29-9fc7-4061-9205-0eadeac03203" />  
-
-7. Do the same for the "Read Line (1) from (sfx_status.txt)" and point it towards the text file.
-<img width="600" height="315" alt="image" src="https://github.com/user-attachments/assets/f96e9e10-c996-4067-86b5-2ce786f7a407" />
 
 ## Optional: Kick.bot plugin for additional functions
 The native integration is still in active development. KICKs are not yet tracked. If you want to use those, or other things like channel point redeems we need the community kick.bot.  
