@@ -29,11 +29,14 @@ Note: This folder contains a file `config.json` which we will be updating in a f
 
 # Step 3: OBS Setup (example)
 > **Note:** Note: We are adding the SFX browser source to OBS here. The process is similar if you end up using Streamlabs or similar streaming software.
-## Add SFX browser source
-Next we will be creating the overlay in OBS which will play the SFX.  
-_(Please name them as listed as they're called by those names by the script.)_
 
-1. tbd
+1. Open OBS and navigate to your main scene.
+2. Add a browser source via "Add source" --> "Browser" (name it however you'd like, eg. "SFX")  
+<img width="448" height="328" alt="image" src="https://github.com/user-attachments/assets/a2ffc6ae-c45c-4023-9521-a8e12434b959" />
+
+3. Set the URL to `http://127.0.0.1:5123/`, change the resolution to what you have (probably 1920x1080 (Kick max.) and check "Control audio via OBS".  
+<img width="722" height="641" alt="image" src="https://github.com/user-attachments/assets/faae5356-baa2-4a31-9f1a-862dedf9b7a2" />
+
 
 
 # Step 4: Streamer.bot Setup
