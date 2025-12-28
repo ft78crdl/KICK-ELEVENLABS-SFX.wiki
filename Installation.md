@@ -1,6 +1,5 @@
-(UNDER REVISION FOR V2 - use the history for the old documentation)
+**(UNDER REVISION FOR V2 - use the history for the old documentation)**
 
-# Intro
 > **Note:** This is "vibe coded slop" I did to see how hard it could be to implement. Sharing this in hopes to see some creative use in future streams.
 > I verified it works if you follow these steps, but I'm writing this for like 2 people. HMU if you struggle.
 
