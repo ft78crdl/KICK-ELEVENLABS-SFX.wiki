@@ -71,6 +71,12 @@ You should be getting the [commands](https://github.com/ft78crdl/KICK-ELEVENLABS
 3. The commands will be imported as "Disabled" so go to "Commands" section and enable them all through the right click option "Enable" (until none are red anymore).  
 <img width="1137" alt="image" src="https://github.com/user-attachments/assets/92a98d2e-0f08-4597-8b4d-af6ecf6b8d8f" />
 
+4. Now go back to the "Actions" section and click on "SFX Settings (Run once)". In the "Sub-Actions" panel on the right double click `Set global "sfxDirectory" to 'C:\.....'` and replace the path to point to where you unzipped the `KICK-ELEVENLABS-SFX` files to (no trailing "\" please).  
+<img width="1639" alt="image" src="https://github.com/user-attachments/assets/c97f3f43-3474-4675-9cee-5e474d5d8efe" />
+
+(If you desire feel free to edit any other variables you want to change as in regards to how much things cost or people earn.)
+
+5. Now reopen Streamer.bot and we are ready to go!
 
 ## Optional: Kick.bot plugin for additional functions
 The native integration is still in active development. KICKs are not yet tracked. If you want to use those, or other things like channel point redeems we need the community kick.bot.  
