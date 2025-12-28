@@ -68,8 +68,8 @@ This should hopefully run smooth if you got the prerequisites done...
 
 You should be getting the [commands](https://github.com/ft78crdl/KICK-ELEVENLABS-SFX/wiki/Commands) added.
 
-3. The commands will be imported as "disabled" so go to "Commands" and enable them all through the right click option.
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/b1f11963-49df-46f8-b648-42fea45ff430" />
+3. The commands will be imported as "Disabled" so go to "Commands" section and enable them all through the right click option "Enable" (until none are red anymore).  
+<img width="1137" height="733" alt="image" src="https://github.com/user-attachments/assets/92a98d2e-0f08-4597-8b4d-af6ecf6b8d8f" />
 
 
 ## Optional: Kick.bot plugin for additional functions
