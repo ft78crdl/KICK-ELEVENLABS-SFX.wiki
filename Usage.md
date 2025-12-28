@@ -41,7 +41,8 @@ To change it open `config.json` in an editor and adjust `prompt_influence` to so
 
 ## SFX Library / presets
 You can spice things up (or save money) by using local SFX files. This is entirely optional but I did include some examples.  
-Place whatever .mp3 files you want to use in the `/sfx_library` sub directory where you extracted the script. They will be triggered by it's exact file name! If you don't like certain sounds just delete them from this directory.
+  
+Place whatever .mp3 files you want to use in the `/sfx_library` sub directory where you extracted the script. They will be triggered by it's exact file name! If you don't like certain sounds just delete them from this directory.  
 To turn this off completely set `enable_local_library` to `false` in the `config.json` and disable the `!sounds` command within Streamer.bot.
   
 Note: the OBS playback length will be set dynamically to match your .mp3 and bypasses the length limit defined in the config.json!
