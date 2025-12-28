@@ -87,11 +87,7 @@ This should hopefully run smooth if you got the prerequisites done...
 2. Navigate to the `streamerbot_imports/streamerbot_commands` file included with the initial script download and either copy and paste it in the dialog or drag and drop it to import the things.
 <img width="900" height="674" alt="image" src="https://github.com/user-attachments/assets/bfab44cf-cb2f-40b0-acbb-e4b879340532" />
 
-You should be getting the commands added:
-* `!points` - will tell the users how many credits they have
-* `!sfx` - the logic to fire the SFX script (if the user has >=100 credits)
-* `!sfxon` - to enable SFX
-* `!sfxoff` - to disable SFX
+You should be getting the [commands](https://github.com/ft78crdl/KICK-ELEVENLABS-SFX/wiki/Commands) added.
 
 3. The commands will be imported as "disabled" so go to "Commands" and enable them all through the right click option.
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/b1f11963-49df-46f8-b648-42fea45ff430" />
