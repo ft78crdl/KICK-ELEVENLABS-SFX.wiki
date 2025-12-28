@@ -12,13 +12,13 @@ The most important one is obviously `!sfx` 😊. Don't think much else needs to 
 <summary>How to check?</summary>
 
 The top-right will show a yellow dot if the official Kick isn't connected:  
-<img width="264" height="166" alt="image" src="https://github.com/user-attachments/assets/45c0f4ae-db30-4a43-a726-072ff827a811" />
+<img width="264" alt="image" src="https://github.com/user-attachments/assets/45c0f4ae-db30-4a43-a726-072ff827a811" />
   
 The bottom right will show the status on the Streamer.bot login:  
-<img width="314" height="243" alt="image" src="https://github.com/user-attachments/assets/4c84c7e3-0ea8-44f2-9bbc-3e8b5a113a68" />
+<img width="314" alt="image" src="https://github.com/user-attachments/assets/4c84c7e3-0ea8-44f2-9bbc-3e8b5a113a68" />
 
 The Kick.bot extension will show it's sign in status on program start. Otherwise you can go "Actions" --> "KickBot" and right click the "Test" trigger and say "Test trigger" for it to open the authentication window:  
-<img width="540" height="248" alt="image" src="https://github.com/user-attachments/assets/ebb8c765-9bb3-4205-8be4-9f2002972f31" />
+<img width="540" alt="image" src="https://github.com/user-attachments/assets/ebb8c765-9bb3-4205-8be4-9f2002972f31" />
 </details>
 
 * Ensure the SFXServer is running (start `run.bat`).
@@ -49,10 +49,10 @@ Note: the playback length will be set dynamically to match your .mp3 and bypasse
 # Manually adjust user credits
 You can edit points from within Streamer.bot though for minor point adjustments see the `!tip` command instead.  
 The credits are stored as a "persistent global user variable". To see those open the "Global Variables":  
-<img width="771" height="124" alt="image" src="https://github.com/user-attachments/assets/ff44564a-6154-4637-a3b3-a60451d95ca7" />  
+<img width="771" alt="image" src="https://github.com/user-attachments/assets/ff44564a-6154-4637-a3b3-a60451d95ca7" />  
 
 Then switch to the "persistent user globals" tab and select whatever user you want or add them (if they're not listed yet). Then either edit the `userPoints` variable to the desired value or add it in:  
-<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/2a3d7f95-2a92-45dd-99c0-20a3d5d598a4" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/2a3d7f95-2a92-45dd-99c0-20a3d5d598a4" />
 
 # Widget overlays
 See the general (AI) help regarding the visual overlay [here](https://github.com/ft78crdl/KICK-ELEVENLABS-SFX/tree/main/templates/overlays).  
