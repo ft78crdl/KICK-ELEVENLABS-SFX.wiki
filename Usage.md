@@ -1,13 +1,12 @@
-# Usage/tips
-## Available commands
+# Available commands
 See [available commands](https://github.com/ft78crdl/KICK-ELEVENLABS-SFX/wiki/Commands) for help on how to use them.   
 The most important one is obviously `!sfx` 😊. Don't think much else needs to be explained.
 
-## How to run (after installation)
+# How to run (after installation)
 1. Start Streamer.bot.
 2. Start `run.bat` from within the directory you unzipped `KICK-ELEVENLABS-SFX` to. Don't close the window that opens!
 
-## Help & Troubleshooting
+# Help & Troubleshooting
 * Within Streamer.bot, make sure you are logged into all the services.  
 <details>
 <summary>How to check?</summary>
@@ -30,16 +29,16 @@ The Kick.bot extension will show it's sign in status on program start. Otherwise
 * Check the "Action History" within Streamer.bot if commands do nothing.
 * Check `\logs` withing the SFX directory or Streamer.bot.
 
-## Customize length of generated SFX
+# Customize length of generated SFX
 Open the `config.json` in an editor and change the `max_duration` value to X seconds (default is 23 like on FTL).
 
-## Elevenlabs prompt influence
+# Elevenlabs prompt influence
 This is [defined](https://audio-generation-plugin.com/elevenlabs-mastering-sound-effect-prompts/) by them the following way:  
 Prompt Influence Slider: This controls how closely the AI adheres to your prompt. A higher setting means the AI will try to match your description exactly, while a lower setting allows for more creative interpretation. Experiment with this to find the perfect balance between precision and unexpected creativity.  
   
 To change it open `config.json` in an editor and adjust `prompt_influence` to something between 0.0 and 1.0. Fishtank supposedly uses a value above 0.5.
 
-## SFX Library / presets
+# SFX Library / presets
 You can spice things up (or save money) by using local SFX files. This is entirely optional but I did include some examples.  
   
 Place whatever .mp3 files you want to use in the `/sfx_library` sub directory where you extracted the script. They will be triggered by it's exact file name! If you don't like certain sounds just delete them from this directory.  
@@ -47,7 +46,7 @@ To turn this off completely set `enable_local_library` to `false` in the `config
   
 Note: the playback length will be set dynamically to match your .mp3 and bypasses the length limit defined in the config.json!
 
-## Manually adjust user credits
+# Manually adjust user credits
 You can edit points from within Streamer.bot though for minor point adjustments see the `!tip` command instead.  
 The credits are stored as a "persistent global user variable". To see those open the "Global Variables":  
 <img width="771" height="124" alt="image" src="https://github.com/user-attachments/assets/ff44564a-6154-4637-a3b3-a60451d95ca7" />  
@@ -55,11 +54,11 @@ The credits are stored as a "persistent global user variable". To see those open
 Then switch to the "persistent user globals" tab and select whatever user you want or add them (if they're not listed yet). Then either edit the `userPoints` variable to the desired value or add it in:  
 <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/2a3d7f95-2a92-45dd-99c0-20a3d5d598a4" />
 
-## Widget overlays
+# Widget overlays
 See the general (AI) help regarding the visual overlay [here](https://github.com/ft78crdl/KICK-ELEVENLABS-SFX/tree/main/templates/overlays).  
 People have not been using the overlays in V1 so the option is here with some presets and placement options but it's now harder to customize yourself. If you got a vision just let AI generate one for you based off existing ones and a screenshot of how it should look...
 
-## Portability
+# Portability
 You can use the widget from your computer on your local network on mobile with the network address listed at the startup of `run.bat`:
 ````
 2025-12-28 13:24:55,123 - INFO -   Widget URLs (add as Browser Source):
