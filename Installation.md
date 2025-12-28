@@ -1,7 +1,6 @@
 (UNDER REVISION FOR V2 - use the history for the old documentation)
 
-# AI SFX Command for Kick.com (with Streamer.bot and Elevenlabs)
-## Intro
+# Intro
 > **Note:** This is "vibe coded slop" I did to see how hard it could be to implement. Sharing this in hopes to see some creative use in future streams.
 > I verified it works if you follow these steps, but I'm writing this for like 2 people. HMU if you struggle.
 
@@ -12,14 +11,14 @@ Be aware that unless you go to the ['creator tier'](https://elevenlabs.io/pricin
 The credit system is set up for how a certain person thought he'd do it --> donate KICKs = you get SFX credit. With this in mind certain steps of the setup can be simplified or be tweaked eg. just limit the commands to Subs, add a cooldown to the command instead, Ko-fi buy in, channel points redeem or also e.g. Award credits for Subs.
 
 
-## Step 1: Download the AI SFX logic and optional files
+# Step 1: Download the AI SFX logic and optional files
 1. Download https://github.com/ft78crdl/KICK-ELEVENLABS-SFX/archive/refs/heads/main.zip  
 2. Unzip wherever you want to keep it (eg. C:\Apps\StreamerBotSFX).  
 
 Note: This folder contains a file `config.json` which we will be updating in a few of the following steps. Open it in the text editor to do so.
 
 
-## Step 2: ElevenLabs API Setup
+# Step 2: ElevenLabs API Setup
 1. Sign up at [ElevenLabs.io](https://elevenlabs.io/).
 2. When asked, choose the "Creative" platform (not sure if it asks everyone, but it's the only obvious choice with "Sound Effects" listed).
 3. After being done, go to Profile > API Keys (or [click here](https://elevenlabs.io/app/developers/api-keys)).
@@ -29,19 +28,19 @@ Note: This folder contains a file `config.json` which we will be updating in a f
 5. Copy the presented key you get after creating and paste it inside the quotes for `elevenlabs_api_key` in the `config.json`.
 
 
-## Step 3: OBS Setup (example)
+# Step 3: OBS Setup (example)
 > **Note:** Note: We are adding the SFX browser source to OBS here. The process is similar if you end up using Streamlabs or similar streaming software.
-### Add SFX browser source
+## Add SFX browser source
 Next we will be creating the overlay in OBS which will play the SFX.  
 _(Please name them as listed as they're called by those names by the script.)_
 
 1. tbd
 
 
-## Step 4: Streamer.bot Setup
+# Step 4: Streamer.bot Setup
 Streamer.bot is a cool little software that allows you tons of control over stream interactions. I'd recommend it even outside of this use case, though you gotta be less lazy than when using prebuilt widgets.  
 
-### Basic setup   
+## Basic setup   
 1. Download [Streamer.bot](https://streamer.bot/api/releases/streamer.bot/1.0.1/download) (Version 1.X.X).
 2. Start Streamer.bot.exe.
 3. Setup the Streamer.bot login integration (required to use the KICK functions), etc. --> In general just follow their [Wiki](https://docs.streamer.bot/get-started/installation) [2](https://docs.streamer.bot/get-started/setup).
@@ -54,7 +53,7 @@ Streamer.bot is a cool little software that allows you tons of control over stre
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/d7da00a0-d540-41e3-9ea1-a280c0d64ce8" />
 
 
-### Import chat commands & logic
+## Import chat commands & logic
 This should hopefully run smooth if you got the prerequisites done...
 
 1. In Streamer.bot, click "Import" (top bar).
@@ -78,7 +77,7 @@ You should be getting the [commands](https://github.com/ft78crdl/KICK-ELEVENLABS
 7. Do the same for the "Read Line (1) from (sfx_status.txt)" and point it towards the text file.
 <img width="600" height="315" alt="image" src="https://github.com/user-attachments/assets/f96e9e10-c996-4067-86b5-2ce786f7a407" />
 
-### Optional: Kick.bot plugin for additional functions
+## Optional: Kick.bot plugin for additional functions
 The native integration is still in active development. KICKs are not yet tracked. If you want to use those, or other things like channel point redeems we need the community kick.bot.  
 (Close Streamer.bot when installing it.)
 
@@ -94,7 +93,7 @@ The native integration is still in active development. KICKs are not yet tracked
 6. Now click "Import" on top and load the `streamerbot_imports/streamerbot_KICKs` from within the initial script directory. See the previous "Import chat commands & logic" if you need a reminder of how to.
 
 
-## Step 5: Verify Setup
+# Step 5: Verify Setup
 1. The easiest way to verify the setup is to assign yourself some credits to play with. Go to "Global Variables" on top.
 <img width="758" height="97" alt="image" src="https://github.com/user-attachments/assets/e5138908-5345-4530-8549-3dcc8362c35f" />
 
