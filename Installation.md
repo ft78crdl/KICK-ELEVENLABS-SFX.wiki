@@ -1,4 +1,4 @@
-# AI SFX Command for Kick.com (OBS + Streamer.bot)
+# AI SFX Command for Kick.com (with Streamer.bot and Elevenlabs)
 ## Intro
 > **Note:** This is "vibe coded slop" I did to see how hard it could be to implement. Sharing this in hopes to see some creative use in future streams.
 > I verified it works if you follow these steps, but I'm writing this for like 2 people. HMU if you struggle.
