@@ -107,25 +107,4 @@ The native integration is still in active development. KICKs are not yet tracked
 4. Name it `userPoints` and assign whatever count you want.
 <img width="600" height="202" alt="image" src="https://github.com/user-attachments/assets/0c10f124-96cf-4228-bdde-902a496befea" />
 
-5. Make sure everything is running; OBS, Streamer.bot. `!sfx prompt` whatever you like in Kick chat. You don't need to be live to trigger it.
-
-As for when things don't work:
-* If the script fails you should get an error message popup.
-* There is also an error log at `StreamerBotSFX\logs\sfx_log.txt`.
-* In Streamer.bot under "Action & Queues" > "Action History" will be a log of tracked events.
-
-
-## Optional: Setup local SFX files
-You can spice things up (or save money) by using local SFX files. This is entirely optional and only partially makes sense to handle with the script but it's there as a functionality.  
-
-Place whatever .mp3 you want to use in the `/sfx_library` subdirectory where you extracted the script. They will be triggered by it's exact file name!
-To help people find them import the following !sounds command into Streamer.bot like you did with others before: `streamerbot_imports\streamerbot_subs`. 
-Afterwards switch to "Commands" and enable it (disabled after import).
-<img width="642" height="274" alt="image" src="https://github.com/user-attachments/assets/fd84630a-a1e2-43f9-8742-44ca24b2ca34" />
-
-Now that's done, update the folder path to where the files are located:
-<img width="1366" height="491" alt="image" src="https://github.com/user-attachments/assets/57b7e200-3d50-4028-a8b3-dc73cc318e84" />
- 
-If no sounds are playing make sure you didn't set `enable_local_library` to `false` in the config.json.
-
-(The OBS playback length will be set dynamically to match your mp3 and bypasses the generated length set otherwise.)
+5. Make sure everything is running; OBS, Streamer.bot. `!sfx prompt` whatever you like in Kick chat. You don't need to be live to trigger it. (Remember: the local library files are "free" for this.)
