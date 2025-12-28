@@ -46,6 +46,12 @@ To turn this off completely set `enable_local_library` to `false` in the `config
   
 Note: the playback length will be set dynamically to match your .mp3 and bypasses the length limit defined in the config.json!
 
+# Change SFX pricing and buy-ins
+I've setup some variables to edit if you want to change the pricing structure for the SFX. In Streamer.bot go to the "Action" sections and select "SFX Settings (Run once)". There you'll find them in the "Sub-actions" section to the right. Just double click what you want to adjust. If you don't want to hand out credits for either KICKs or Subs set them to `0`. If you are considering wanting to make them free I'd recommend allowing a buy in via CP redeems to make it easier to achieve this.
+
+<img width="1639" alt="image" src="https://github.com/user-attachments/assets/5360fa9b-4d86-4c3c-8d24-5de8743e89b7" />
+
+
 # Manually adjust user credits
 You can edit points from within Streamer.bot though for minor point adjustments see the `!tip` command instead.  
 The credits are stored as a "persistent global user variable". To see those open the "Global Variables":  
@@ -65,4 +71,5 @@ You can use the widget from your computer on your local network on mobile with t
 2025-12-28 13:24:55,123 - INFO -     Local:    http://127.0.0.1:5123/
 2025-12-28 13:24:55,123 - INFO -     Network:  http://192.168.X.XX:5123/
 ````
-If you know what you are doing you can also publish the service against the internet and use it from everywhere, or host it on an external server. I'm however not offering support for this and will be too difficult for most... Ask AI...
+If you know what you are doing you can also publish the service against the internet and use it from everywhere, or host it on an external server. I'm however not offering support for this and will be too difficult for most... Ask AI...  
+Keep in mind that if you are targeting an external server, that you update the `sfxServerUrl` within the Streamer.bot "SFX Settings" sub-action.
