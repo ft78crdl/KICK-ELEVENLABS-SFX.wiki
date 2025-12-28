@@ -37,6 +37,8 @@ Note: This folder contains a file `config.json` which we will be updating in a f
 3. Set the URL to `http://127.0.0.1:5123/`, change the resolution to what you have (probably 1920x1080 (Kick max.) and check "Control audio via OBS".  
 <img width="722" height="641" alt="image" src="https://github.com/user-attachments/assets/faae5356-baa2-4a31-9f1a-862dedf9b7a2" />
 
+4. Enable "Monitoring" for the source so you can hear the SFX when they come through (like you do for TTS, etc. (if you have not done this before pick the "monitoring" device in the OBS settings)).  
+<img width="920" height="419" alt="image" src="https://github.com/user-attachments/assets/90543436-bbcc-4236-9eb3-66a1d4e1b27c" />
 
 
 # Step 4: Streamer.bot Setup
