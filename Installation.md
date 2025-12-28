@@ -22,7 +22,7 @@ Note: This folder contains a file `config.json` which we will be updating in a f
 2. When asked, choose the "Creative" platform (not sure if it asks everyone, but it's the only obvious choice with "Sound Effects" listed).
 3. After being done, go to Profile > API Keys (or [click here](https://elevenlabs.io/app/developers/api-keys)).
 4. Create a new key. You only need to grant access to "Sound Effects".  
-<img width="523" height="560" alt="image" src="https://github.com/user-attachments/assets/56f47404-50e7-4e98-9fe8-977c25d1c66d" />  
+<img width="523" alt="image" src="https://github.com/user-attachments/assets/56f47404-50e7-4e98-9fe8-977c25d1c66d" />  
 
 5. Copy the presented key you get after creating and paste it inside the quotes for `elevenlabs_api_key` in the `config.json`.
 
@@ -32,13 +32,13 @@ Note: This folder contains a file `config.json` which we will be updating in a f
 
 1. Open OBS and navigate to your main scene.
 2. Add a browser source via "Add source" --> "Browser" (name it however you'd like, eg. "SFX")  
-<img width="448" height="328" alt="image" src="https://github.com/user-attachments/assets/a2ffc6ae-c45c-4023-9521-a8e12434b959" />
+<img width="448" alt="image" src="https://github.com/user-attachments/assets/a2ffc6ae-c45c-4023-9521-a8e12434b959" />
 
 3. Set the URL to `http://127.0.0.1:5123/`, change the resolution to what you have (probably 1920x1080 (Kick max.) and check "Control audio via OBS".  
-<img width="722" height="641" alt="image" src="https://github.com/user-attachments/assets/faae5356-baa2-4a31-9f1a-862dedf9b7a2" />
+<img width="722" alt="image" src="https://github.com/user-attachments/assets/faae5356-baa2-4a31-9f1a-862dedf9b7a2" />
 
 4. Enable "Monitoring" for the source so you can hear the SFX when they come through (like you do for TTS, etc. (if you have not done this before pick the "monitoring" device in the OBS settings)).  
-<img width="920" height="419" alt="image" src="https://github.com/user-attachments/assets/90543436-bbcc-4236-9eb3-66a1d4e1b27c" />
+<img width="920" alt="image" src="https://github.com/user-attachments/assets/90543436-bbcc-4236-9eb3-66a1d4e1b27c" />
 
 
 # Step 4: Streamer.bot Setup
@@ -48,28 +48,28 @@ Streamer.bot is a cool little software that allows you tons of control over stre
 1. Download [Streamer.bot](https://streamer.bot/api/releases/streamer.bot/1.0.1/download) (Version 1.X.X).
 2. Start Streamer.bot.exe.
 3. Setup the Streamer.bot login integration (required to use the KICK functions), etc. --> In general just follow their [Wiki](https://docs.streamer.bot/get-started/installation) [2](https://docs.streamer.bot/get-started/setup).
-<img width="362" height="191" alt="image" src="https://github.com/user-attachments/assets/9bda60f4-5d36-4ee6-a2a0-28f67a14c7dd" />
+<img width="362" alt="image" src="https://github.com/user-attachments/assets/9bda60f4-5d36-4ee6-a2a0-28f67a14c7dd" />
 
 4. Also sign into the "Broadcaster Account" for Kick through "Login".
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/dcd4dbfb-4042-4a85-86c2-59c64c6c716e" />
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/dcd4dbfb-4042-4a85-86c2-59c64c6c716e" />
 
 5. You have the choice of using a bot account to send the messages as, which just means setting up another KICK account with whatever name you desire. To do so log into that account before clicking the said login button (Recommended)
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/d7da00a0-d540-41e3-9ea1-a280c0d64ce8" />
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/d7da00a0-d540-41e3-9ea1-a280c0d64ce8" />
 
 
 ## Import chat commands & logic
 This should hopefully run smooth if you got the prerequisites done...
 
 1. In Streamer.bot, click "Import" (top bar).
-<img width="272" height="90" alt="image" src="https://github.com/user-attachments/assets/167be426-125c-4eaf-8318-3654fda72d6b" />
+<img width="272" alt="image" src="https://github.com/user-attachments/assets/167be426-125c-4eaf-8318-3654fda72d6b" />
 
 2. Navigate to the `streamerbot_imports/streamerbot_commands` file included with the initial script download and either copy and paste it in the dialog or drag and drop it to import the things.
-<img width="900" height="674" alt="image" src="https://github.com/user-attachments/assets/f5fc9bda-d5ec-45d4-ae91-abaef34e197c" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/f5fc9bda-d5ec-45d4-ae91-abaef34e197c" />
 
 You should be getting the [commands](https://github.com/ft78crdl/KICK-ELEVENLABS-SFX/wiki/Commands) added.
 
 3. The commands will be imported as "Disabled" so go to "Commands" section and enable them all through the right click option "Enable" (until none are red anymore).  
-<img width="1137" height="733" alt="image" src="https://github.com/user-attachments/assets/92a98d2e-0f08-4597-8b4d-af6ecf6b8d8f" />
+<img width="1137" alt="image" src="https://github.com/user-attachments/assets/92a98d2e-0f08-4597-8b4d-af6ecf6b8d8f" />
 
 
 ## Optional: Kick.bot plugin for additional functions
@@ -80,25 +80,25 @@ The native integration is still in active development. KICKs are not yet tracked
 2. Follow the instructions as seen [here](https://github.com/Sehelitar/Kick.bot/wiki/Installation).
 3. ^Since the screenshots are a bit outdated; make sure to extract the files directory into a subfolder `dlls` (create if required).
 4. Start Streamer.bot and click "Import" at the top and locate the `actions.txt` which is within the `dlls` subdirectory. Open it and copy paste it or drag and drop it on the import window. 
-<img width="900" height="674" alt="image" src="https://github.com/user-attachments/assets/932a6fde-168a-47d4-8c4d-429bdaf2eb05" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/932a6fde-168a-47d4-8c4d-429bdaf2eb05" />
 
 5. It should ask you to sign in as well, do that. If not prompted reopen Streamer.bot again. (If you sign in through Google or another OpenID service you need to manually reset your password if you don't have it.) Needs at least the "Broadcaster Account" and again optional the "Bot Account".
-<img width="540" height="248" alt="image" src="https://github.com/user-attachments/assets/02846eaa-a033-4d9c-ad5c-76f16cb2e5e8" />
+<img width="540" alt="image" src="https://github.com/user-attachments/assets/02846eaa-a033-4d9c-ad5c-76f16cb2e5e8" />
 
 6. Now click "Import" on top and load the `streamerbot_imports/streamerbot_KICKs` from within the initial script directory. See the previous "Import chat commands & logic" if you need a reminder of how to.
 
 
 # Step 5: Verify Setup
 1. The easiest way to verify the setup is to assign yourself some credits to play with. Go to "Global Variables" on top.
-<img width="758" height="97" alt="image" src="https://github.com/user-attachments/assets/e5138908-5345-4530-8549-3dcc8362c35f" />
+<img width="758" alt="image" src="https://github.com/user-attachments/assets/e5138908-5345-4530-8549-3dcc8362c35f" />
 
 2. Switch to the "Persisted User Globals" tab and click "Add User" and search yourself in the list.
-<img width="816" height="512" alt="image" src="https://github.com/user-attachments/assets/770d241b-8473-4534-8a09-72d7449758f3" />
+<img width="816" alt="image" src="https://github.com/user-attachments/assets/770d241b-8473-4534-8a09-72d7449758f3" />
 
 3. Right click in the body and select "Add Variable".
-<img width="199" height="118" alt="image" src="https://github.com/user-attachments/assets/4fc1bb63-3fd2-43a5-9d08-a3c7d6bab73d" />
+<img width="199" alt="image" src="https://github.com/user-attachments/assets/4fc1bb63-3fd2-43a5-9d08-a3c7d6bab73d" />
 
 4. Name it `userPoints` and assign whatever count you want.
-<img width="600" height="202" alt="image" src="https://github.com/user-attachments/assets/0c10f124-96cf-4228-bdde-902a496befea" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/0c10f124-96cf-4228-bdde-902a496befea" />
 
 5. Make sure everything is running; OBS, Streamer.bot. `!sfx prompt` whatever you like in Kick chat. You don't need to be live to trigger it. (Remember: the local library files are "free" for this.)
