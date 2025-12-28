@@ -1,3 +1,5 @@
+(UNDER REVISION FOR V2 - use the history for the old documentation)
+
 # AI SFX Command for Kick.com (with Streamer.bot and Elevenlabs)
 ## Intro
 > **Note:** This is "vibe coded slop" I did to see how hard it could be to implement. Sharing this in hopes to see some creative use in future streams.
@@ -27,43 +29,17 @@ Note: This folder contains a file `config.json` which we will be updating in a f
 5. Copy the presented key you get after creating and paste it inside the quotes for `elevenlabs_api_key` in the `config.json`.
 
 
-## Step 3: OBS Setup
-### Enable WebSocket
-First we need to make sure that the script can control your OBS Scenes. For that we need to enable the WebSocket.
-
-1. In OBS, go to Tools > WebSocket Server Settings.
-2. Enable the WebSocket server.
-<img width="677" height="632" alt="image" src="https://github.com/user-attachments/assets/f6b8496e-70ca-435d-8195-f6f501f270db" />
-
-3. Copy the Server Password and paste this password into your `config.json` file under `obs_password`.  
-4. _If your Server port is something other than 4455 then also change the number listed in the config for `obs_port`_
-
-### Create the Sources in the OBS scene
+## Step 3: OBS Setup (example)
+> **Note:** Note: We are adding the SFX browser source to OBS here. The process is similar if you end up using Streamlabs or similar streaming software.
+### Add SFX browser source
 Next we will be creating the overlay in OBS which will play the SFX.  
 _(Please name them as listed as they're called by those names by the script.)_
 
-1. Create a Group in your scene named `SFX`*.
-2. Inside that group, add:
-   1. Text Source (GDI+): Name it `SFX Prompt Text` _(add whatever placeholder text you want)_.
-   2. Text Source (GDI+): Name it `SFX Prompt Sender` _(add whatever placeholder text you want)_.
-   3. Media Source: Name it `SFX Audio 1`. Tick "Restart playback when source becomes active".
-3. Adjust things to however you want them to look. You can also add images to the group, etc. _(Sadly there is no easy way to share OBS elements with others.)_
-4. Once done set the state of the group to hidden but leave the rest within visible (click the "eye" icon). 
-<img width="298" height="257" alt="image" src="https://github.com/user-attachments/assets/e7d26223-997e-4660-9369-1945b770b210" />
-
-5. Now we need to make sure we hear the SFX too. Go to Advanced Audio Properties (cog icon in mixer) → Set SFX Audio 1 to "Monitor and Output".  
-<img width="352" height="257" alt="image" src="https://github.com/user-attachments/assets/829d3da2-aa94-4bce-8209-87fa22a68b7e" />  
-
-(If not visible untick "Active source only".) 
-<img width="1100" height="340" alt="image" src="https://github.com/user-attachments/assets/4b70ccd8-cb3a-4562-a14d-290aa0d51e3e" />
-
-_I'm assuming you did a similar setup already for Kickbot TTS and have set the monitor device in the OBS settings. Otherwise do that now._  
-
-_*the group and SFX name can be changed in the config.json but there is probably no reason to name them differently._
+1. tbd
 
 
 ## Step 4: Streamer.bot Setup
-Streamer.bot is a cool little software that allows you tons of control over stream interactions. I'd recommend it even outside of this use case, though you gotta be less lazy than when using something like Streamlabs.  
+Streamer.bot is a cool little software that allows you tons of control over stream interactions. I'd recommend it even outside of this use case, though you gotta be less lazy than when using prebuilt widgets.  
 
 ### Basic setup   
 1. Download [Streamer.bot](https://streamer.bot/api/releases/streamer.bot/1.0.1/download) (Version 1.X.X).
