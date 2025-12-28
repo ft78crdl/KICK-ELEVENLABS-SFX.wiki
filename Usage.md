@@ -1,13 +1,4 @@
 # Usage/tips
-## Generate SFX
-Enter `!sfx whatever the prompt you want`. If it matches a preset MP3 SFX it will play it instead.  
-
-## Check current credits
-Enter [`!points`/`!pts`/`!credits`/`!cred`] and you'll get a reply with how many credits you currently own.
-
-## Enable/disable SFX
-Enter `!sfxon` or `!sfxoff` respectively in chat (limited to mods).
-
 ## Manually adjust user credits
 You can edit points from within Streamer.bot. I didn't make a command. The credits are stored as a "persistent global user variable". To see those open the "Global Variables":
 <img width="771" height="124" alt="image" src="https://github.com/user-attachments/assets/ff44564a-6154-4637-a3b3-a60451d95ca7" />  
