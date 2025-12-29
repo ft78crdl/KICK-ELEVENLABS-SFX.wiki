@@ -13,6 +13,9 @@ _Global cooldown of 10 seconds._
 `!sfxstatus` to query if the `!sfx` command is turned on or off (open to any user).  
 _Global cooldown of 5 seconds._
 
+# !sfxqueue
+`!sfxqueue` to list the amount of pending `!sfx` in the queue. Number position only, no duration.
+
 # !sfxon
 `!sfxon` to turn the !sfx command on (default state).  
 _Limited to mods and the broadcaster._
