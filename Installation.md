@@ -90,7 +90,7 @@ You should be getting the [commands](https://github.com/ft78crdl/KICK-ELEVENLABS
 5. Now reopen Streamer.bot and we are ready to go!
 
 # Step 5: Verify Setup
-1. The easiest way to verify the setup is to assign yourself some credits to play with. Do so via `!tip @Yourname 1000` in Kick chat (if nothing happens you either closed Streamer.bot or are already [failing](https://github.com/ft78crdl/KICK-ELEVENLABS-SFX/wiki/Usage#help--troubleshooting) ;).
+1. The easiest way to verify the setup is to assign yourself some credits to play with. Do so via `!tip @Yourname 1000` in Kick chat (if nothing happens you either closed Streamer.bot or are already [failing](https://github.com/ft78crdl/KICK-ELEVENLABS-SFX/wiki/Usage#help--troubleshooting) ;)).
 
 2. Make sure everything is running; 
   * OBS or your desired streaming software.
