@@ -90,21 +90,10 @@ You should be getting the [commands](https://github.com/ft78crdl/KICK-ELEVENLABS
 5. Now reopen Streamer.bot and we are ready to go!
 
 # Step 5: Verify Setup
-1. The easiest way to verify the setup is to assign yourself some credits to play with. Go to "Global Variables" on top.
-<img width="758" alt="image" src="https://github.com/user-attachments/assets/e5138908-5345-4530-8549-3dcc8362c35f" />
+1. The easiest way to verify the setup is to assign yourself some credits to play with. Do so via `!tip @Yourname 1000` in Kick chat (if nothing happens you either closed Streamer.bot or are already [failing](https://github.com/ft78crdl/KICK-ELEVENLABS-SFX/wiki/Usage#help--troubleshooting) ;).
 
-2. Switch to the "Persisted User Globals" tab and click "Add User" and search yourself in the list.
-<img width="816" alt="image" src="https://github.com/user-attachments/assets/770d241b-8473-4534-8a09-72d7449758f3" />
-
-3. Right click in the body and select "Add Variable".
-<img width="199" alt="image" src="https://github.com/user-attachments/assets/4fc1bb63-3fd2-43a5-9d08-a3c7d6bab73d" />
-
-4. Name it `userPoints` and assign whatever count you want.
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/0c10f124-96cf-4228-bdde-902a496befea" />
-
-5. Make sure everything is running; 
+2. Make sure everything is running; 
   * OBS or your desired streaming software.
-  * Streamer.bot
   * SFXServer (start via `run.bat` in it's program directory). [On first launch your Windows Firewall might ask you for permissions to the network. Grant them for local and public.]
 
-6. `!sfx prompt` whatever you like in Kick chat. You don't need to be live to trigger it. (Remember: the local library files are "free" for this. Eg. `!sfx kaljeezy` for a short one.)
+3. `!sfx prompt` whatever you like in Kick chat. You don't need to be live to trigger it. (Remember: the local library files are "free" for this. Eg. `!sfx kaljeezy` for a short one.)
