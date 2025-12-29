@@ -102,4 +102,9 @@ You should be getting the [commands](https://github.com/ft78crdl/KICK-ELEVENLABS
 4. Name it `userPoints` and assign whatever count you want.
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/0c10f124-96cf-4228-bdde-902a496befea" />
 
-5. Make sure everything is running; OBS, Streamer.bot and the SFXServer (start via `run.bat`). `!sfx prompt` whatever you like in Kick chat. You don't need to be live to trigger it. (Remember: the local library files are "free" for this. Eg. `!sfx kaljeezy` for a short one.)
+5. Make sure everything is running; 
+  * OBS or your desired streaming software.
+  * Streamer.bot
+  * SFXServer (start via `run.bat` in it's program directory).
+
+6. `!sfx prompt` whatever you like in Kick chat. You don't need to be live to trigger it. (Remember: the local library files are "free" for this. Eg. `!sfx kaljeezy` for a short one.)
