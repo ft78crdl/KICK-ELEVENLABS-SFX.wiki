@@ -51,7 +51,6 @@ I've setup some variables to edit if you want to change the pricing structure fo
 
 <img width="1639" alt="image" src="https://github.com/user-attachments/assets/5360fa9b-4d86-4c3c-8d24-5de8743e89b7" />
 
-
 # Manually adjust user credits
 You can edit points from within Streamer.bot though for minor point adjustments see the `!tip` command instead.  
 The credits are stored as a "persistent global user variable". To see those open the "Global Variables":  
