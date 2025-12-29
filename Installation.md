@@ -105,6 +105,6 @@ You should be getting the [commands](https://github.com/ft78crdl/KICK-ELEVENLABS
 5. Make sure everything is running; 
   * OBS or your desired streaming software.
   * Streamer.bot
-  * SFXServer (start via `run.bat` in it's program directory).
+  * SFXServer (start via `run.bat` in it's program directory). [On first launch your Windows Firewall might ask you for permissions to the network. Grant them for local and public.]
 
 6. `!sfx prompt` whatever you like in Kick chat. You don't need to be live to trigger it. (Remember: the local library files are "free" for this. Eg. `!sfx kaljeezy` for a short one.)
