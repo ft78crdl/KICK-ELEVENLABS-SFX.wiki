@@ -51,7 +51,7 @@ Streamer.bot is a cool little software that allows you tons of control over stre
 4. Also sign into the "Broadcaster Account" for Kick through "Login".
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/dcd4dbfb-4042-4a85-86c2-59c64c6c716e" />
 
-5. You have the choice of using a bot account to send the messages as, which just means setting up another KICK account with whatever name you desire. To do so log into that account before clicking the said login button (Recommended)
+5. You have the choice of using a bot account to send the messages as, which just means setting up another KICK account with whatever name you desire. To do so log into that account before clicking the said login button (Recommended) (Also make that account mod or some messages might not send!)
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/d7da00a0-d540-41e3-9ea1-a280c0d64ce8" />
 
 ## Kick.bot plugin for additional functions
