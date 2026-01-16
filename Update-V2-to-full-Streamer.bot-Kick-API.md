@@ -12,7 +12,7 @@ Delete the Kick.bot plugin action:
 
 Close Streamer.bot and delete the `dlls` folder (which contains the Kick.bot plug-in DLLs).
 
-
+Done. You're now running on the full native Streamer.bot Kick.com integration.
 
 
 
