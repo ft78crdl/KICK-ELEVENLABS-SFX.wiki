@@ -54,19 +54,6 @@ Streamer.bot is a cool little software that allows you tons of control over stre
 5. You have the choice of using a bot account to send the messages as, which just means setting up another KICK account with whatever name you desire. To do so log into that account before clicking the said login button (Recommended) (Also make that account mod or some messages might not send!)
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/d7da00a0-d540-41e3-9ea1-a280c0d64ce8" />
 
-## Kick.bot plugin for additional functions
-The native integration is still in active development. KICKs are not yet tracked. The community kick.bot offers this among other functionalities (like handling CP redeems).  
-(Close Streamer.bot when installing it.)
-
-1. Download [Kick.bot plugin](https://github.com/Sehelitar/Kick.bot/releases/download/v1.1.0/Kick.bot-v1.1.0.1_SB-v1.0.zip) (for "SB-v1.0").
-2. Follow the instructions as seen [here](https://github.com/Sehelitar/Kick.bot/wiki/Installation).
-3. ^Since the screenshots are a bit outdated; make sure to extract the files directory into a subfolder `dlls` (create if required).
-4. Start Streamer.bot and click "Import" at the top and locate the `actions.txt` which is within the `dlls` subdirectory. Open it and copy paste it or drag and drop it on the import window. 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/932a6fde-168a-47d4-8c4d-429bdaf2eb05" />
-
-5. It should ask you to sign in as well, do that. If not prompted reopen Streamer.bot again. (If you sign in through Google or another OpenID service you need to manually reset your password if you don't have it.) Needs at least the "Broadcaster Account" and again optional the "Bot Account". (If this prompt is missing, check if you have Windows notifications set to DND.)
-<img width="540" alt="image" src="https://github.com/user-attachments/assets/02846eaa-a033-4d9c-ad5c-76f16cb2e5e8" />
-
 
 ## Import chat commands & logic
 This should hopefully run smooth if you got the prerequisites done...
