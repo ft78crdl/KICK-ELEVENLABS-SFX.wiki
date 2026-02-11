@@ -64,11 +64,42 @@ See the general (AI) help regarding the visual overlay [here](https://github.com
 People have not been using the overlays in V1 so the option is here with some presets and placement options but it's now harder to customize yourself. If you got a vision just let AI generate one for you based off existing ones and a screenshot of how it should look...
 
 # Portability
-You can use the widget from your computer on your local network on mobile with the network address listed at the startup of `run.bat`:
+You can use the widget from your computer on your local network (=Wi-fi) on mobile with the "network" address listed at the startup of `run.bat`:
 ````
 2025-12-28 13:24:55,123 - INFO -   Widget URLs (add as Browser Source):
 2025-12-28 13:24:55,123 - INFO -     Local:    http://127.0.0.1:5123/
 2025-12-28 13:24:55,123 - INFO -     Network:  http://192.168.X.XX:5123/
 ````
-If you know what you are doing you can also publish the service against the internet and use it from everywhere, or host it on an external server. I'm however not offering support for this and will be too difficult for most... Ask AI...  
-Keep in mind that if you are targeting an external server, that you update the `sfxServerUrl` within the Streamer.bot "SFX Settings" sub-action.
+Just add it in like you would Kickbot. You have to keep Streamer.bot and the SFX server running while you wander about with your phone keep in mind! (Did you know it could also handle a BRB stream? Wow... so cool!)  
+  
+And if you know what you are doing you could also publish the service against the internet and use it from anywhere... or host it on an external server (though that would need a GUI). I'm however not offering extended support for this and will be too difficult for most... Ask AI...  eg.
+
+<details> 
+<summary>How Gemini would do it:</summary>
+Yes, you can. Since you mentioned you are a novice, I strongly recommend avoiding "Port Forwarding" (the traditional method) because it exposes your home IP address to the internet and requires complex router configuration.
+
+Instead, the easiest and safest way is to use a Tunneling Service. This creates a secure link from your computer to the internet without changing any router settings.
+
+Here is the step-by-step guide using a free tool called ngrok.
+
+Step 1: Get the Tool (ngrok)
+1. Go to [ngrok.com](https://www.google.com/search?q=https://ngrok.com/) and sign up for a free account.
+2. Download the version for Windows.
+3. Unzip the downloaded file. You will see a file named `ngrok.exe`.
+
+Step 2: Connect your Account
+1. On the ngrok dashboard (in your browser), look for the "Connect your account" section.
+2. Copy the command that looks like this: `ngrok config add-authtoken YOUR_TOKEN_HERE`
+3. Open the folder where you unzipped `ngrok.exe`.
+4. Type `cmd `in the folder's address bar (at the top) and hit Enter. A black command window will open.
+5. Paste the command you copied and hit Enter.
+
+Step 3: Publish Port 5123
+1. Make sure your KICK-ELEVENLABS-SFX application is running (you should have started run.bat already).
+2. In that same black command window, type the following command and hit Enter: `ngrok http 5123`
+3. You will see a status screen. Look for the line that says Forwarding. It will look something like this: `Forwarding https://random-name.ngrok-free.app -> http://localhost:5123`
+
+Step 4: Use the Link
+1. The URL: Copy that `https://...ngrok-free.app` link. This is your new "public" address for the application.
+</details> 
+
