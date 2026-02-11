@@ -70,7 +70,7 @@ You can use the widget from your computer on your local network (=Wi-fi) on mobi
 2025-12-28 13:24:55,123 - INFO -     Local:    http://127.0.0.1:5123/
 2025-12-28 13:24:55,123 - INFO -     Network:  http://192.168.X.XX:5123/  <---- THIS
 ````
-Just add it in like you would Kickbot. You have to keep Streamer.bot and the SFX server running while you wander about with your phone keep in mind! (Did you know it could also handle a BRB stream? Wow... so cool!)  
+Just add it in like you would Kickbot. You have to keep Streamer.bot and the SFX server running while you wander about with your phone keep in mind! (Did you know it could also handle a BRB screen? Wow... so cool!)  
   
 And if you know what you are doing you could also publish the service against the internet and use it from anywhere... or host it on an external server (though that would need a GUI). I'm however not offering extended support for this and will be too difficult for most... Ask AI...  eg.
 
